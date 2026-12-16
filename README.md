@@ -34,3 +34,7 @@
 git clone https://github.com/ZYOZI/RegenerationGame.git
 cd RegenerationGame
 ./gradlew lwjgl3:run
+
+## Лицензия
+   © 2026 Владимир Золотов. Все права защищены.
+   Исходный код доступен для ознакомления, коммерческое использование запрещено.
