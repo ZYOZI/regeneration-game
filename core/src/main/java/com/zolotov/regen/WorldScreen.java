@@ -1,3 +1,12 @@
+/*
+ * Copyright (c) 2026 Vladimir Zolotov
+ *
+ * Этот файл является частью проекта Regeneration.
+ * Разрешён просмотр в образовательных целях.
+ * Запрещено: коммерческое использование, распространение, модификация.
+ * Лицензия: https://github.com/ZYOZI/regeneration-game/blob/master/LICENSE
+ */
+
 package com.zolotov.regen;
 
 import com.badlogic.gdx.Gdx;

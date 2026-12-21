@@ -1,0 +1,25 @@
+COPYRIGHT LICENSE
+
+Copyright (c) 2026 Vladimir Zolotov
+
+All rights reserved.
+
+This software and associated documentation files (the "Software") are provided
+for evaluation and educational purposes only.
+
+PERMITTED USES:
+- Viewing and reading source code
+- Understanding software architecture and implementation
+- Educational and research purposes
+
+PROHIBITED USES (without written permission):
+- Commercial use
+- Distribution or sublicensing
+- Modification and creation of derivative works
+- Use in production environments
+
+The Software is provided "as is", without warranty of any kind, express or
+implied, including but not limited to the warranties of merchantability,
+fitness for a particular purpose and noninfringement.
+
+For commercial licensing, contact: vovcan283@gmail.com
